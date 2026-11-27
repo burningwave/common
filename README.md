@@ -14,7 +14,6 @@
 [![GitHub open issues](https://img.shields.io/github/issues/burningwave/common)](https://github.com/burningwave/common/issues)
 [![GitHub closed issues](https://img.shields.io/github/issues-closed/burningwave/common)](https://github.com/burningwave/common/issues?q=is%3Aissue+is%3Aclosed)
 
-[![Artifact downloads](https://www.burningwave.org/generators/generate-burningwave-artifact-downloads-badge.php?artifactId=common)](https://www.burningwave.org/artifact-downloads/?show-overall-trend-chart=false&artifactId=common&startDate=2023-10)
 [![Repository dependents](https://badgen.net/github/dependents-repo/burningwave/common)](https://github.com/burningwave/common/network/dependents)
 [![HitCount](https://www.burningwave.org/generators/generate-visited-pages-badge.php)](https://www.burningwave.org#bw-counters)
 
