@@ -4,7 +4,7 @@
 <img src="https://raw.githubusercontent.com/burningwave/burningwave.github.io/main/logo.png" alt="logo.png" height="180px" align="right"/>
 </a>
 
-[![Maven Central with version prefix filter](https://img.shields.io/maven-central/v/org.burningwave/common/0)](https://maven-badges.herokuapp.com/maven-central/org.burningwave/common/)
+[![Maven Central with version prefix filter](https://img.shields.io/maven-central/v/org.burningwave/common/0)](https://central.sonatype.com/artifact/org.burningwave/common)
 [![GitHub](https://img.shields.io/github/license/burningwave/common)](https://github.com/burningwave/common/blob/master/LICENSE)
 
 [![Platforms](https://img.shields.io/badge/platforms-Windows%2C%20Mac%20OS%2C%20Linux-orange)](https://github.com/burningwave/common/actions/runs/14230822015)
